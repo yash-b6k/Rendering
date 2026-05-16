@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "name": "Java 8 (New)",
+      "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+      "description": "Multi-choice test that measures the knowledge of Java programming concepts and the ability to use Java libraries to write code.",
+      "job_levels": ["Graduate", "Mid-Professional", "Professional Individual Contributor"],
+      "languages": ["English (USA)"],
+      "duration_minutes": 10,
+      "test_type": "K"
+    },
+    {
+      "name": "C++ Programming (New)",
+      "url": "https://www.shl.com/solutions/products/product-catalog/view/c-programming-new-4122/",
+      "description": "Multi-choice test that measures the knowledge of programming in the C++ language and the ability to use the C++ standard library to write code.",
+      "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+      "languages": ["English (USA)"],
+      "duration_minutes": 10,
+      "test_type": "K"
+    },
+    {
+      "name": "Python (New)",
+      "url": "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+      "description": "Multi-choice test that measures knowledge of Python programming and common language features used by developers.",
+      "job_levels": ["Graduate", "Mid-Professional", "Professional Individual Contributor"],
+      "languages": ["English (USA)"],
+      "duration_minutes": 10,
+      "test_type": "K"
+    },
+    {
+      "name": "OPQ32r",
+      "url": "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+      "description": "Personality assessment used to understand workplace behavioral preferences and role fit.",
+      "job_levels": ["Graduate", "Mid-Professional", "Manager", "Executive"],
+      "languages": ["English (USA)"],
+      "duration_minutes": 25,
+      "test_type": "P"
+    },
+    {
+      "name": "General Ability Screen",
+      "url": "https://www.shl.com/solutions/products/product-catalog/view/general-ability-screen/",
+      "description": "Ability assessment that measures reasoning and general cognitive ability for workplace roles.",
+      "job_levels": ["Graduate", "Mid-Professional", "Professional Individual Contributor"],
+      "languages": ["English (USA)"],
+      "duration_minutes": 36,
+      "test_type": "A"
+    }
+  ]
+}
